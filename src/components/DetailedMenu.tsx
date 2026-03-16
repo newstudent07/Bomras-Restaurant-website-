@@ -94,76 +94,76 @@ const drinksMenu = [
     category: "House Special Cocktails",
     description: "All Egg-White Cocktails can be made Vegan",
     items: [
-      { name: "Kaffir Lime Martini", price: "", description: "Vodka, Kaffir Lime Leaf, Lime" },
-      { name: "Jamun Feni Picante", price: "", description: "Jamun Feni, Chili, Asian herbs, Lime" },
-      { name: "Bastenga Bloody Mary", price: "", description: "Vodka, Fermented Bamboo Shoot, Tomato Juice, Tabasco, Worcestershire" },
-      { name: "The Pinto Pereira", price: "", description: "Jamun Feni, Lime" },
-      { name: "Coco Chili Highball", price: "", description: "White Rum, Asian Herbs & Chili Infusion, Coconut Water" },
-      { name: "House G & T", price: "", description: "Gin, Homemade Tonic Water, Garden Thai Basil" },
-      { name: "Goan Sunrise", price: "", description: "Pisco, Passionfruit, Bitters, Egg-White" },
-      { name: "\"Danger, Danger\" Clarified Negroni", price: "", description: "Passionfruit, Gin, Martini Rosso, Campari" },
-      { name: "The Bitter End", price: "", description: "Silver Tequila, Campari, Fresh Grapefruit Juice, House Lavender Syrup, Egg-White" },
-      { name: "Bomras Special", price: "", description: "Vodka, Lemongrass, Ginger" }
+      { name: "Kaffir Lime Martini", price: "650", description: "Vodka, Kaffir Lime Leaf, Lime" },
+      { name: "Jamun Feni Picante", price: "650", description: "Jamun Feni, Chili, Asian herbs, Lime" },
+      { name: "Bastenga Bloody Mary", price: "650", description: "Vodka, Fermented Bamboo Shoot, Tomato Juice, Tabasco, Worcestershire" },
+      { name: "The Pinto Pereira", price: "650", description: "Jamun Feni, Lime" },
+      { name: "Coco Chili Highball", price: "650", description: "White Rum, Asian Herbs & Chili Infusion, Coconut Water" },
+      { name: "House G & T", price: "650", description: "Gin, Homemade Tonic Water, Garden Thai Basil" },
+      { name: "Goan Sunrise", price: "650", description: "Pisco, Passionfruit, Bitters, Egg-White" },
+      { name: "\"Danger, Danger\" Clarified Negroni", price: "650", description: "Passionfruit, Gin, Martini Rosso, Campari" },
+      { name: "The Bitter End", price: "650", description: "Silver Tequila, Campari, Fresh Grapefruit Juice, House Lavender Syrup, Egg-White" },
+      { name: "Bomras Special", price: "650", description: "Vodka, Lemongrass, Ginger" }
     ]
   },
   {
     category: "Classic Cocktails",
     description: "Ask your server for any Classic Cocktail of your choice & we will try our best to make it for you!",
     items: [
-      { name: "Whiskey Sour", price: "", description: "" },
-      { name: "Margarita", price: "", description: "" },
-      { name: "Old Fashioned", price: "", description: "" },
-      { name: "Sangria", price: "", description: "" },
-      { name: "Negroni", price: "", description: "" },
-      { name: "Martini", price: "", description: "" },
-      { name: "Daiquiri", price: "", description: "" }
+      { name: "Whiskey Sour", price: "600", description: "" },
+      { name: "Margarita", price: "600", description: "" },
+      { name: "Old Fashioned", price: "600", description: "" },
+      { name: "Sangria", price: "600", description: "" },
+      { name: "Negroni", price: "600", description: "" },
+      { name: "Martini", price: "600", description: "" },
+      { name: "Daiquiri", price: "600", description: "" }
     ]
   },
   {
     category: "Wine",
     items: [
-      { name: "Bubbly", price: "", description: "Chandon Brut, India | Moët & Chandon, France" },
-      { name: "Wine By Glass", price: "", description: "Sula, Riesling, India | Sensi, Pinot Grigio, Italy | Sula Dindori, Shiraz, India | Santana Tempranillo, Italy" },
-      { name: "White Wine", price: "", description: "Grover Art Collection, Sauvignon Blanc, India | Le Grand Noir, Chardonnay, France" },
-      { name: "Red Wine", price: "", description: "Grover la Reserve, Cabernet Sauvignon, India | Le Grand Noir, Shiraz / Ganache, France | Ricossa Barolo, Nebbiolo, Italy | Château Goumin Bordeaux, France | Scirocco Fassati Chianti | Trapiche Malbec, Argentina" }
+      { name: "Bubbly", price: "800", description: "Chandon Brut, India | Moët & Chandon, France" },
+      { name: "Wine By Glass", price: "750", description: "Sula, Riesling, India | Sensi, Pinot Grigio, Italy | Sula Dindori, Shiraz, India | Santana Tempranillo, Italy" },
+      { name: "White Wine", price: "3500", description: "Grover Art Collection, Sauvignon Blanc, India | Le Grand Noir, Chardonnay, France" },
+      { name: "Red Wine", price: "3500", description: "Grover la Reserve, Cabernet Sauvignon, India | Le Grand Noir, Shiraz / Ganache, France | Ricossa Barolo, Nebbiolo, Italy | Château Goumin Bordeaux, France | Scirocco Fassati Chianti | Trapiche Malbec, Argentina" }
     ]
   },
   {
     category: "Spirits",
     items: [
-      { name: "Vodka", price: "", description: "Smirnoff | Absolut | Grey Goose | Beluga | Belvedere | Legend of Kremlin | SKY" },
-      { name: "Gin", price: "", description: "Stranger & Sons | Pumori | Hendricks | Botanist | Tanqueray / Tanqueray 10 | Bombay Sapphire | Monkey 47 | Hapusa | Bulldog | Roku | Beefeater | Tamras" },
-      { name: "Tequila / Mezcal", price: "", description: "Jose Cuervo Silver | Jose Cuervo Reposado | Patrón Silver | Patrón Reposado | Creyente" },
-      { name: "Blended Whiskey", price: "", description: "Monkey Shoulder | Woodburns | Chivas 12 YO | J W Black Label | Hibiki | Johnnie Walker Blue Label | Royal Salute 21 YO | Johnnie Walker Gold Label" },
-      { name: "Single Malt Whiskey", price: "", description: "Balvenie 12 YO | Laphroaig 10 YO | Fettercairn | Glenfiddich 12 YO | Glenfiddich 18 YO | Talisker 10 YO | Yamazaki | Clynelish 14 YO | Craigellachie 13 YO | Glenlivet 12 YO | Lagavulin 16 YO" },
-      { name: "Rum & Cognac", price: "", description: "Segredo Aldeia White | Segredo Aldeia Cafe | Bacardi Oro | Hennessy VS | Diplomatico Reserva | Remy Martin | Hennessy XO | Plantation Rum Silver / Dark" },
-      { name: "Others", price: "", description: "Pisco | Campari | Aperol | Jagermeister | Baileys | Cazulo Cashew Feni | Cazulo Dukshiri Feni | House Jamun Feni | Quaffine | Hakushika Sake (300 ml) | Disaronno" }
+      { name: "Vodka", price: "400", description: "Smirnoff | Absolut | Grey Goose | Beluga | Belvedere | Legend of Kremlin | SKY" },
+      { name: "Gin", price: "450", description: "Stranger & Sons | Pumori | Hendricks | Botanist | Tanqueray / Tanqueray 10 | Bombay Sapphire | Monkey 47 | Hapusa | Bulldog | Roku | Beefeater | Tamras" },
+      { name: "Tequila / Mezcal", price: "550", description: "Jose Cuervo Silver | Jose Cuervo Reposado | Patrón Silver | Patrón Reposado | Creyente" },
+      { name: "Blended Whiskey", price: "500", description: "Monkey Shoulder | Woodburns | Chivas 12 YO | J W Black Label | Hibiki | Johnnie Walker Blue Label | Royal Salute 21 YO | Johnnie Walker Gold Label" },
+      { name: "Single Malt Whiskey", price: "700", description: "Balvenie 12 YO | Laphroaig 10 YO | Fettercairn | Glenfiddich 12 YO | Glenfiddich 18 YO | Talisker 10 YO | Yamazaki | Clynelish 14 YO | Craigellachie 13 YO | Glenlivet 12 YO | Lagavulin 16 YO" },
+      { name: "Rum & Cognac", price: "450", description: "Segredo Aldeia White | Segredo Aldeia Cafe | Bacardi Oro | Hennessy VS | Diplomatico Reserva | Remy Martin | Hennessy XO | Plantation Rum Silver / Dark" },
+      { name: "Others", price: "450", description: "Pisco | Campari | Aperol | Jagermeister | Baileys | Cazulo Cashew Feni | Cazulo Dukshiri Feni | House Jamun Feni | Quaffine | Hakushika Sake (300 ml) | Disaronno" }
     ]
   },
   {
     category: "Beers",
     items: [
-      { name: "Simba WIT", price: "", description: "" },
-      { name: "GBC Peoples Lager", price: "", description: "" },
-      { name: "Chimay Brown Ale", price: "", description: "" },
-      { name: "Susegado English Ale", price: "", description: "" },
-      { name: "Heineken", price: "", description: "" },
-      { name: "Kingfisher", price: "", description: "" }
+      { name: "Simba WIT", price: "300", description: "" },
+      { name: "GBC Peoples Lager", price: "300", description: "" },
+      { name: "Chimay Brown Ale", price: "600", description: "" },
+      { name: "Susegado English Ale", price: "350", description: "" },
+      { name: "Heineken", price: "300", description: "" },
+      { name: "Kingfisher", price: "250", description: "" }
     ]
   },
   {
     category: "Non-Alcoholic Beverages",
     items: [
-      { name: "Booch Gold Kombucha", price: "", description: "" },
-      { name: "Kokum No Rum", price: "", description: "Kokum, Cranberry & Black Salt" },
-      { name: "Bomras Refresher", price: "", description: "Lemongrass & Ginger" },
-      { name: "Virgin Passion Mojito", price: "", description: "Passion fruit Shrubs & Mint" },
-      { name: "Perrier Sparkling", price: "", description: "" },
-      { name: "Svami Tonic | Svami Cucumber", price: "", description: "" },
-      { name: "Svami Ginger Ale", price: "", description: "" },
-      { name: "Sepoy & Co. Indian Tonic", price: "", description: "" },
-      { name: "Red Bull", price: "", description: "" },
-      { name: "Kelzai Still", price: "", description: "" }
+      { name: "Booch Gold Kombucha", price: "250", description: "" },
+      { name: "Kokum No Rum", price: "250", description: "Kokum, Cranberry & Black Salt" },
+      { name: "Bomras Refresher", price: "250", description: "Lemongrass & Ginger" },
+      { name: "Virgin Passion Mojito", price: "250", description: "Passion fruit Shrubs & Mint" },
+      { name: "Perrier Sparkling", price: "300", description: "" },
+      { name: "Svami Tonic | Svami Cucumber", price: "200", description: "" },
+      { name: "Svami Ginger Ale", price: "200", description: "" },
+      { name: "Sepoy & Co. Indian Tonic", price: "200", description: "" },
+      { name: "Red Bull", price: "250", description: "" },
+      { name: "Kelzai Still", price: "150", description: "" }
     ]
   }
 ];
